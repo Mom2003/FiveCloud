@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FiveCloud.UI", "FiveCloud.UI\FiveCloud.UI\FiveCloud.UI.csproj", "{B80C124A-CD76-40AD-9F27-664C84F79CE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FiveCloud.UI.Client", "FiveCloud.UI\FiveCloud.UI.Client\FiveCloud.UI.Client.csproj", "{8EBE67CD-F38F-49F1-8971-5864259AA6F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B80C124A-CD76-40AD-9F27-664C84F79CE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B80C124A-CD76-40AD-9F27-664C84F79CE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B80C124A-CD76-40AD-9F27-664C84F79CE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B80C124A-CD76-40AD-9F27-664C84F79CE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EBE67CD-F38F-49F1-8971-5864259AA6F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EBE67CD-F38F-49F1-8971-5864259AA6F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EBE67CD-F38F-49F1-8971-5864259AA6F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EBE67CD-F38F-49F1-8971-5864259AA6F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F9FA25B-100D-4B89-812A-C7D3553BF58B}
+	EndGlobalSection
+EndGlobal
